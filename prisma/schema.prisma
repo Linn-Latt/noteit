@@ -104,7 +104,6 @@ model Note {
   deletedAt  DateTime?
 
   @@index([title])
-  @@index([content])
   @@index([userId])
   @@index([notebookId])
 }
